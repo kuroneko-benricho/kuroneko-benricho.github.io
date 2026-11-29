@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>くろねこ便利帳｜紹介したアイテム</title>
+<title>くろねこ便利帳｜猫と暮らすおすすめ</title>
 <style>
   :root { --bg:#faf8f5; --card:#fff; --text:#2b2b2b; --muted:#777; --accent:#bf0000; }
   * { box-sizing:border-box; }
@@ -12,15 +12,23 @@
          font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif; }
   header { padding:20px 16px 8px; text-align:center; }
   h1 { font-size:18px; margin:0 0 6px; }
+  h2 { font-size:15px; margin:0 0 8px; }
   .note { font-size:12px; color:var(--muted); margin:0; line-height:1.6; }
+  .events { max-width:720px; margin:8px auto 0; padding:0 16px; }
+  .ev { display:flex; align-items:center; gap:8px; background:#fff4f4; border:1px solid #f1c9c9;
+        border-radius:12px; padding:12px; margin-bottom:8px; color:inherit; text-decoration:none;
+        font-size:14px; font-weight:600; }
+  .ev .go { margin-left:auto; background:var(--accent); color:#fff; font-size:12px;
+            border-radius:8px; padding:6px 10px; white-space:nowrap; }
   main { max-width:720px; margin:0 auto; padding:12px 16px 32px;
          display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
   .card { background:var(--card); border-radius:12px; overflow:hidden; text-decoration:none;
           color:inherit; box-shadow:0 1px 3px rgba(0,0,0,.08); display:flex; flex-direction:column; }
-  .card img { width:100%; aspect-ratio:1/1; object-fit:cover; background:#eee; }
+  .card img, .noimg { width:100%; aspect-ratio:1/1; object-fit:cover; background:#eee; }
+  .noimg { display:flex; align-items:center; justify-content:center; color:#bf0000; font-weight:700; }
   .body { padding:8px 10px 12px; display:flex; flex-direction:column; gap:6px; flex:1; }
   .pr { font-size:10px; color:var(--muted); border:1px solid #ccc; border-radius:4px;
-        padding:0 4px; align-self:flex-start; }
+        padding:0 4px; align-self:flex-start; font-weight:400; }
   .name { font-size:14px; margin:0; line-height:1.4; flex:1; }
   .btn { background:var(--accent); color:#fff; font-size:13px; text-align:center;
          border-radius:8px; padding:8px 0; }
@@ -30,29 +38,140 @@
 </head>
 <body>
 <header>
-  <h1>くろねこ便利帳｜紹介したアイテム</h1>
-  <p class="note">Instagramで紹介したアイテムを、新しい順にのせています。<br>
-  【PR】このページは楽天アフィリエイトを利用しています。<br>
-  お値段や在庫は、リンク先の楽天市場でご確認ください。</p>
+  <h1>くろねこ便利帳｜猫と暮らすおすすめ</h1>
+  <p class="note">猫と暮らす毎日に、あると助かるものを集めています。<br>
+  【PR】このページは楽天アフィリエイトを利用しています。</p>
 </header>
 <main>
+    <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fioroi%2Fxxtsq3lsp%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fioroi%2Fxxtsq3lsp%2F" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/ioroi/cabinet/08674576/09756047/imgrc0122423382-1.jpg" alt="カメラ付き自動給餌器" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">カメラ付き自動給餌器</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpetselect%2F1400006400%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fpetselect%2F1400006400%2F" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/petselect/cabinet/cat/fence/quick/1400101400_sp.jpg" alt="猫の脱走防止ゲート" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">猫の脱走防止ゲート</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://a.r10.to/h57Qn7" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/ryouhin-monogatari/cabinet/sale/salethumb/petsheets-s_sale.jpg" alt="ペットシーツ" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">ペットシーツ</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisia%2F4903351011250%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeisia%2F4903351011250%2F" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/beisia/cabinet/09095992/4903351011250.jpg" alt="鉱物系 猫砂 5L×4個" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">鉱物系 猫砂 5L×4個</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://a.r10.to/h55f9T" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/tmartr/cabinet/thumb/wps-2604221.jpg" alt="壁紙保護シート" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">壁紙保護シート</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://a.r10.to/hPjqfR" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/ioroi/cabinet/08674576/09520600/00.jpg" alt="自動給水器" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">自動給水器</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://a.r10.to/hPmCR8" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/onetenth/cabinet/thum_sale_20240124/12425452/imgrc0159585349.jpg" alt="グルーミングスプレー" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">グルーミングスプレー</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://a.r10.to/hg2otg" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/sumainokonbini/cabinet/8jiaolong/1/8jiaolong-89.jpg" alt="折りたたみ式 ペットサークル" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">折りたたみ式 ペットサークル</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fran0000%2Fnyanko_yado01%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fran0000%2Fnyanko_yado01%2F" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/ran0000/cabinet/imgrc0101410124.jpg" alt="大きめ 爪とぎベッド" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">大きめ 爪とぎベッド</p><span class="btn">楽天で見る</span></div>
+    </a>
     <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fm-style2021%2Fgd321-1%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fm-style2021%2Fgd321-1%2F" target="_blank" rel="sponsored noopener">
       <img src="https://shop.r10s.jp/m-style2021/cabinet/08248474/13931702/imgrc0155758988.jpg" alt="もこもこ ドーム型ペットベッド" loading="lazy">
-      <div class="body">
-        <span class="pr">PR</span>
-        <p class="name">もこもこ ドーム型ペットベッド</p>
-        <span class="btn">楽天で見る</span>
-      </div>
+      <div class="body"><span class="pr">PR</span><p class="name">もこもこ ドーム型ペットベッド</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faniha-petlife%2Fd001%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Faniha-petlife%2Fd001%2F" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/aniha-petlife/cabinet/13368473/13390981/ver4/imgrc0153949514.jpg" alt="水にまぜる液体ハミガキ" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">水にまぜる液体ハミガキ</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnecoichi%2Fnbbalibalibowl%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fnecoichi%2Fnbbalibalibowl%2F" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/necoichi/cabinet/12894435/bbalibalibowl-1.jpg" alt="爪とぎベッド すり鉢型" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">爪とぎベッド すり鉢型</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnagaipet%2Famt0293%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fnagaipet%2Famt0293%2F" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/nagaipet/cabinet/05373044/05668553/11251024/imgrc0100508636.jpg" alt="キャットタワー スリム 175cm" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">キャットタワー スリム 175cm</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnyanzaq%2F405059%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fnyanzaq%2F405059%2F" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/nyanzaq/cabinet/059/405059.jpg" alt="猫用ドライフード デュオ" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">猫用ドライフード デュオ</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurosu%2F10014271%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurosu%2F10014271%2F" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/kurosu/cabinet/rakulogo/rakulogo23/r2214_00232.jpg" alt="鉱物系 猫砂 小粒" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">鉱物系 猫砂 小粒</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmax-hikari%2Fep023%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fmax-hikari%2Fep023%2F" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/max-hikari/cabinet/zaka/11204684/imgrc0086894764.jpg" alt="ペットドライヤーボックス" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">ペットドライヤーボックス</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnyanzaq%2F10066%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fnyanzaq%2F10066%2F" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/nyanzaq/cabinet/066/10066.jpg" alt="おからの猫砂 7L×4個" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">おからの猫砂 7L×4個</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmerincosme%2Fip-osp01%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fmerincosme%2Fip-osp01%2F" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/merincosme/cabinet/10682135/10687716/imgrc0114200356.jpg" alt="肉球用 泡シャンプー" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">肉球用 泡シャンプー</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-r-style%2F03-09-28l%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-r-style%2F03-09-28l%2F" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/auc-r-style/cabinet/image10/03-09-28-01all.jpg" alt="ドーム型ペットハウス" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">ドーム型ペットハウス</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4902397875062%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4902397875062%2F" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/rakuten24/cabinet/062/4902397875062.jpg" alt="猫用パウチ まぐろ 48袋" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">猫用パウチ まぐろ 48袋</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitoyoshop3108%2Fptawm01%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitoyoshop3108%2Fptawm01%2F" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/mitoyoshop3108/cabinet/12984670/13825893/ptawm-01c.jpg" alt="ペット用ホットカーペット" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">ペット用ホットカーペット</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchelseas-choice%2Fnyat_tm_003%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fchelseas-choice%2Fnyat_tm_003%2F" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/chelseas-choice/cabinet/13855491/13855493/imgrc0143698905.jpg" alt="ヤスリ入り爪とぎ" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">ヤスリ入り爪とぎ</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fenelabojapan%2F10000000%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fenelabojapan%2F10000000%2F" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/enelabojapan/cabinet/mem_item/06655293/imgrc0075107715.jpg" alt="木質ペレット猫砂 33L" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">木質ペレット猫砂 33L</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4520699632291%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4520699632291%2F" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/rakuten24/cabinet/291/4520699632291.jpg" alt="複数ねこ用 消臭シート" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">複数ねこ用 消臭シート</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901133459788%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F4901133459788%2F" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/rakuten24/cabinet/788/4901133459788.jpg" alt="ちゅ〜る 贅沢バラエティ" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">ちゅ〜る 贅沢バラエティ</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://a.r10.to/h575XD" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/actonline-rk/cabinet/fb002/v1/fb002_00.jpg" alt="フードボール" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">フードボール</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://a.r10.to/hP3LTV" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/niceitems/cabinet/09713159/0219-4.jpg" alt="自動給水器 2L" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">自動給水器 2L</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://a.r10.to/h82VZI" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/sundrug/cabinet/33/4901301382320.jpg" alt="キュレル ディープモイスチャースプレー" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">キュレル ディープモイスチャースプレー</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://a.r10.to/hPpnjV" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/twp-shop/cabinet/pants2/12025969/wfl-z250052_00000.jpg" alt="あったかコクーンパンツ" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">あったかコクーンパンツ</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://a.r10.to/h9JuRs" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/sesame-kagu/cabinet/item/ff_4_item/z181000_mv01_g.jpg" alt="1人がけソファー" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">1人がけソファー</p><span class="btn">楽天で見る</span></div>
+    </a>
+    <a class="card" href="https://a.r10.to/hPrA8e" target="_blank" rel="sponsored noopener">
+      <img src="https://shop.r10s.jp/luckyspread/cabinet/07240546/10248259/imgrc0078419063.jpg" alt="ハグモッチ" loading="lazy">
+      <div class="body"><span class="pr">PR</span><p class="name">ハグモッチ</p><span class="btn">楽天で見る</span></div>
     </a>
     <a class="card" href="https://a.r10.to/hgnvNy" target="_blank" rel="sponsored noopener">
       <img src="https://shop.r10s.jp/safety-plus/cabinet/12423758/imgrc0195498993.jpg" alt="猫専用防災セット" loading="lazy">
-      <div class="body">
-        <span class="pr">PR</span>
-        <p class="name">猫専用防災セット</p>
-        <span class="btn">楽天で見る</span>
-      </div>
+      <div class="body"><span class="pr">PR</span><p class="name">猫専用防災セット</p><span class="btn">楽天で見る</span></div>
     </a>
 </main>
-<footer>最終更新 2026-11-26</footer>
+<footer>最終更新 2026-11-30 03:02</footer>
 </body>
 </html>
