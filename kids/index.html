@@ -32,6 +32,11 @@
   .name { font-size:14px; margin:0; line-height:1.4; flex:1; }
   .btn { background:var(--accent); color:#fff; font-size:13px; text-align:center;
          border-radius:8px; padding:8px 0; }
+  .hero { max-width:720px; margin:8px auto 0; padding:0 16px; display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
+  .hero h2 { margin:4px 0 0; grid-column:1/-1; }
+  .hero .card { outline:2px solid var(--accent); }
+  .hero .card .name { font-size:16px; font-weight:600; }
+  .hero .card .btn { font-size:15px; padding:12px 0; }
   .empty { grid-column:1/-1; text-align:center; color:var(--muted); }
   footer { text-align:center; font-size:11px; color:var(--muted); padding:0 16px 24px; }
 </style>
@@ -42,27 +47,29 @@
   <p class="note">毎日の育児が少しラクになるアイテムを集めています。<br>
   【PR】このページは楽天アフィリエイトを利用しています。</p>
 </header>
-<main>
+<section class="hero"><h2>今日の新着</h2>
     <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-risecreation%2Fr0805%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fauc-risecreation%2Fr0805%2F" target="_blank" rel="sponsored noopener">
-      <div class="noimg">楽天</div>
+      <img src="https://shop.r10s.jp/auc-risecreation/cabinet/product/top-2/r0805_01_c.jpg" alt="子ども用 日めくりカレンダー" loading="lazy">
       <div class="body"><span class="pr">PR</span><p class="name">子ども用 日めくりカレンダー</p><span class="btn">楽天で見る</span></div>
     </a>
     <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamabikoya%2Ftowel_whgrpk%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamabikoya%2Ftowel_whgrpk%2F" target="_blank" rel="sponsored noopener">
-      <div class="noimg">楽天</div>
+      <img src="https://shop.r10s.jp/yamabikoya/cabinet/08574425/10127824/towel_top_2607.jpg" alt="6重ガーゼバスタオル" loading="lazy">
       <div class="body"><span class="pr">PR</span><p class="name">6重ガーゼバスタオル</p><span class="btn">楽天で見る</span></div>
     </a>
     <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2F4979750812392%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2F4979750812392%2F" target="_blank" rel="sponsored noopener">
-      <div class="noimg">楽天</div>
+      <img src="https://shop.r10s.jp/netbaby/cabinet/392/4979750812392.jpg" alt="アンパンマンのおもちゃのレジ" loading="lazy">
       <div class="body"><span class="pr">PR</span><p class="name">アンパンマンのおもちゃのレジ</p><span class="btn">楽天で見る</span></div>
     </a>
     <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-fit%2F03952%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fd-fit%2F03952%2F" target="_blank" rel="sponsored noopener">
-      <div class="noimg">楽天</div>
+      <img src="https://shop.r10s.jp/d-fit/cabinet/itemimg01/03952_sam04.jpg" alt="キャラの子ども歯ブラシ30本" loading="lazy">
       <div class="body"><span class="pr">PR</span><p class="name">キャラの子ども歯ブラシ30本</p><span class="btn">楽天で見る</span></div>
     </a>
     <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnicomart1%2Fp261202114545045%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fnicomart1%2Fp261202114545045%2F" target="_blank" rel="sponsored noopener">
-      <div class="noimg">楽天</div>
+      <img src="https://shop.r10s.jp/nicomart1/cabinet/ppjb202556/imgrc0166467629.jpg" alt="いちごケーキのスクイーズ" loading="lazy">
       <div class="body"><span class="pr">PR</span><p class="name">いちごケーキのスクイーズ</p><span class="btn">楽天で見る</span></div>
     </a>
+</section>
+<main>
     <a class="card" href="https://hb.afl.rakuten.co.jp/hgc/541b1802.396b1154.541b180f.0a80811e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4904810959199%2F&amp;m=https%3A%2F%2Fitem.rakuten.co.jp%2Fedion%2F4904810959199%2F" target="_blank" rel="sponsored noopener">
       <img src="https://shop.r10s.jp/edion/cabinet/goods/ll/img_367/4904810959199_1.jpg" alt="ぷにるんず サンリオキャラクターズ" loading="lazy">
       <div class="body"><span class="pr">PR</span><p class="name">ぷにるんず サンリオキャラクターズ</p><span class="btn">楽天で見る</span></div>
@@ -208,6 +215,6 @@
       <div class="body"><span class="pr">PR</span><p class="name">キッズ 着る毛布</p><span class="btn">楽天で見る</span></div>
     </a>
 </main>
-<footer>最終更新 2026-12-13 22:16</footer>
+<footer>最終更新 2026-12-14 00:03</footer>
 </body>
 </html>
